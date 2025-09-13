@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dance Registration - RhythmHub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+      /* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #121212;
+    top: 0;
+}
+
+
+/* Logo container */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo img {
+  height: 40px;  
+  width: 40px;    
+  margin-right: 10px; 
+}
+
+.logo span {
+  color: #e91e63;  
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #e91e63;
+}
+    header {
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #e91e63;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #1c1c1c;
+      padding: 12px 0;
+    }
+
+    nav a {
+      color: #bbb;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #e91e63;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #1e1e1e;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    form input,
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 8px;
+      background: #2c2c2c;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    form input::placeholder,
+    form textarea::placeholder {
+      color: #999;
+    }
+
+    form button {
+      width: 100%;
+      padding: 12px;
+      background: #e91e63;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #d81b60;
+    }
+
+    footer {
+    text-align: center;
+    padding: 20px;
+    background: #292929;
+    color: #aaa;
+}
+  </style>
+</head>
+<body>
+ <nav class="navbar">
+    <div class="logo"><img src="logo (2).ico" alt="">Rhythm<span>Hub</span></div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="danceForms.html">Dance Forms</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Dance Registration</h1>
+  </header>
+  <div class="container">
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="dance">Select Dance Form</label>
+      <select id="dance" required>
+        <option value="">--Choose Dance Form--</option>
+        <option>Bharatanatyam</option>
+        <option>Hip Hop</option>
+        <option>Salsa</option>
+        <option>Bollywood</option>
+        <option>Ballet</option>
+        <option>Kathak</option>
+        <option>Contemporary</option>
+      </select>
+
+      <label for="message">Any Message</label>
+      <textarea id="message" rows="4" placeholder="Write something..."></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 RhythmHub | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

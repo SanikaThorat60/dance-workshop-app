@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dance Forms - RhythmHub</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      background: #000;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .logo img {
+      height: 40px;
+      width: 40px;
+      margin-right: 10px;
+    }
+
+    .logo span {
+      color: #e91e63;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #bbb;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover,
+    .navbar ul li a.active {
+      color: #e91e63;
+    }
+
+    /* Dance Forms Section */
+    .dance-forms {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .dance-forms h2 {
+      font-size: 2.5rem;
+      color: #e91e63;
+      margin-bottom: 30px;
+    }
+
+    .forms-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .form-card {
+      background: #1e1e1e;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .form-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+    }
+
+    .form-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .form-card h3 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .form-card p {
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+    footer {
+    text-align: center;
+    padding: 20px;
+    background: #292929;
+    color: #aaa;
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><img src="logo (2).ico" alt="">Rhythm<span>Hub</span></div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dance-forms.html" class="active">Dance Forms</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+
+  <!-- Dance Forms Section -->
+  <section class="dance-forms">
+    <h2>Explore Dance Forms</h2>
+    <div class="forms-grid">
+      <div class="form-card">
+        <img src="images/hiphop.jpg" alt="Hip Hop">
+        <h3>Hip Hop</h3>
+        <p>Energetic and expressive dance style with freestyle and street origins.</p>
+      </div>
+
+      <div class="form-card">
+        <img src="images/ballet.jpg" alt="Ballet">
+        <h3>Ballet</h3>
+        <p>Classical dance form emphasizing grace, precision, and storytelling.</p>
+      </div>
+
+      <div class="form-card">
+        <img src="images/salsa.jpg" alt="Salsa">
+
+        <h3>Salsa</h3>
+        <p>A lively Latin partner dance full of rhythm, spins, and fun energy.</p>
+      </div>
+
+      <div class="form-card">
+        <img src="images/kathak.jpg" alt="Kathak">
+        <h3>Kathak</h3>
+        <p>Traditional Indian dance form with storytelling through expressions.</p>
+      </div>
+
+      <div class="form-card">
+        <img src="images/contemporary.jpg" alt="Contemporary">
+        <h3>Contemporary</h3>
+        <p>A fusion of ballet, modern, and jazz movements with free expression.</p>
+      </div>
+
+      <div class="form-card">
+        <img src="images/bharatnatyam.jpg" alt="Bharatanatyam">
+        <h3>Bharatanatyam</h3>
+        <p>One of the oldest Indian classical dances, rich in culture and tradition.</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 RhythmHub | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+    /* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #121212;
+    top: 0;
+}
+
+
+/* Logo container */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo img {
+  height: 40px;  
+  width: 40px;    
+  margin-right: 10px; 
+}
+
+.logo span {
+  color: #e91e63;  
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #e91e63;
+}
+header h1{
+  text-align: center;
+}
+    .login-box,
+    .container {
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #222;
+      border-radius: 8px;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 6px;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #e91e63;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .container {
+      display: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th,
+    td {
+      border: 1px solid #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #333;
+    }
+    footer {
+    text-align: center;
+    padding: 20px;
+    background: #292929;
+    color: #aaa;
+}
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><img src="logo (2).ico" alt="">Rhythm<span>Hub</span></div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="danceForms.html">Dance Forms</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="admin.html">Admin</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Admin Dashboard</h1>
+  </header>
+
+  <!-- Admin Login -->
+  <div class="login-box" id="loginBox">
+    <h2>Organizer Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+    <p id="error" style="color:red; display:none;">Invalid credentials!</p>
+  </div>
+
+  <!-- Admin Content -->
+  <div class="container" id="adminPanel">
+    <h2>Manage Registrations</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Dance Form</th>
+        <th>Message</th>
+      </tr>
+      <tr>
+        <td>Sample User</td>
+        <td>user@example.com</td>
+        <td>Hip Hop</td>
+        <td>Excited to join!</td>
+      </tr>
+    </table>
+  </div>
+  <footer>
+    <p>&copy; 2025 RhythmHub | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function login() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+
+      // Hardcoded admin credentials (change as needed)
+      if (user === "admin" && pass === "1234") {
+        document.getElementById("loginBox").style.display = "none";
+        document.getElementById("adminPanel").style.display = "block";
+      } else {
+        document.getElementById("error").style.display = "block";
+      }
+    }
+  </script>
+</body>
+
+</html>
